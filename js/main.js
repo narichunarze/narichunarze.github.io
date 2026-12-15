@@ -1,4 +1,4 @@
-import { I18N, FACTS, IMPACT, TAGS, TAG_LABEL, PROJECTS, EXPERIENCE, STACK, LEADERSHIP, EDU, SIM } from './data.js?v=20261126b';
+import { I18N, FACTS, IMPACT, TAGS, TAG_LABEL, PROJECTS, EXPERIENCE, STACK, LEADERSHIP, EDU, SIM } from './data.js?v=20261215a';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
@@ -422,14 +422,18 @@ function initSim() {
 
 /* ================= skills network ================= */
 const graph = (() => {
-  const GROUP_COLOR = { ai: '#B06CFF', data: '#FF8A3D', auto: '#F3EEFF' };
+  const GROUP_COLOR = { sec: '#2FD7C4', ai: '#B06CFF', data: '#FF8A3D', auto: '#F3EEFF' };
   const SKILL_GROUP = {
     'Python': 'data', 'pandas': 'data', 'ETL': 'data', 'EDA': 'data', 'Data Visualization': 'data', 'Power BI': 'data', 'KPI Development': 'data', 'Streamlit': 'data', 'Dash': 'data', 'Flask': 'data',
     'Claude AI': 'ai', 'LLMs': 'ai', 'BERT': 'ai', 'NLP': 'ai', 'spaCy': 'ai', 'Prophet': 'ai', 'Predictive Analytics': 'ai', 'Human-in-the-loop': 'ai',
     'Databricks': 'data', 'PySpark': 'data', 'SQL': 'data', 'MLflow': 'ai', 'Genie': 'ai', 'CI/CD': 'auto',
+    'Ollama': 'ai', 'Prompt-injection defense': 'sec', 'ENISA RSIT': 'sec', 'CVSS v4.0': 'sec', 'TLP 2.0': 'sec', 'IOC extraction': 'sec', 'PII detection': 'sec',
+    'Incident response': 'sec', 'NIST CSF 2.0': 'sec', 'HSEEP': 'sec', 'FIRST CSIRT Framework': 'sec', 'Fraud investigation': 'sec',
     'Power Automate': 'auto', 'SharePoint': 'auto', 'Web scraping': 'auto', 'cron': 'auto', 'Odoo': 'auto', 'Regex': 'auto', 'Requirements Gathering': 'auto',
   };
   const HUBS = [
+    { id: 'csirt-triage-assistant', kind: 'case', label: 'CSIRT Triage Assistant', skills: ['Python', 'LLMs', 'Ollama', 'Prompt-injection defense', 'ENISA RSIT', 'CVSS v4.0', 'TLP 2.0', 'IOC extraction', 'Regex', 'Streamlit', 'Human-in-the-loop'] },
+    { id: 'ih-csirt-incident-response-kit', kind: 'case', label: 'IH-CSIRT Ransomware Kit', skills: ['Incident response', 'NIST CSF 2.0', 'TLP 2.0', 'HSEEP', 'FIRST CSIRT Framework'] },
     { id: 'retail-lakehouse-databricks', kind: 'case', label: 'Retail Lakehouse', skills: ['Databricks', 'PySpark', 'SQL', 'Python', 'MLflow', 'Genie', 'ETL', 'Predictive Analytics', 'CI/CD', 'Requirements Gathering'] },
     { id: 'cre-deal-copilot', kind: 'case', label: 'CRE Deal Copilot', skills: ['Databricks', 'PySpark', 'SQL', 'Python', 'MLflow', 'LLMs', 'Streamlit', 'CI/CD', 'Requirements Gathering'] },
     { id: 'invoice-automation-ai', kind: 'case', label: 'Invoice Automation AI', skills: ['Python', 'Claude AI', 'LLMs', 'cron', 'Web scraping', 'Odoo', 'Human-in-the-loop'] },
@@ -437,8 +441,8 @@ const graph = (() => {
     { id: 'demand-forecast-prophet', kind: 'case', label: 'Demand Forecast', skills: ['Python', 'Prophet', 'Predictive Analytics'] },
     { id: 'hr-analytics-platform', kind: 'case', label: 'HR Analytics Platform', skills: ['Python', 'pandas', 'Streamlit', 'Dash', 'Flask', 'KPI Development'] },
     { id: 'bolivia-education-analysis', kind: 'case', label: 'Bolivia Education', skills: ['Python', 'pandas', 'ETL', 'EDA', 'Data Visualization'] },
-    { id: 'ai-data-risk-scanner', kind: 'case', label: 'AI Data Risk Scanner', skills: ['Python', 'spaCy', 'NLP', 'Regex'] },
-    { id: 'xp-telecel', kind: 'exp', xp: 2, label: 'Telecel (Tigo)', skills: ['SharePoint', 'Power Automate', 'Python', 'Requirements Gathering'] },
+    { id: 'ai-data-risk-scanner', kind: 'case', label: 'AI Data Risk Scanner', skills: ['Python', 'spaCy', 'NLP', 'Regex', 'PII detection'] },
+    { id: 'xp-telecel', kind: 'exp', xp: 2, label: 'Telecel (Tigo)', skills: ['SharePoint', 'Power Automate', 'Python', 'Requirements Gathering', 'Fraud investigation'] },
     { id: 'xp-oea', kind: 'exp', xp: 3, label: { es: 'Organización de los Estados Americanos', en: 'Organization of American States' }, short: { es: 'OEA', en: 'OAS' }, skills: ['Power Automate', 'SharePoint', 'Power BI'] },
   ];
   const cv = $('#graph'), ctx = cv.getContext('2d'), stage = cv.parentElement;
@@ -564,7 +568,7 @@ const graph = (() => {
     }
   }
   function relabel() {
-    $('#graphLegend').innerHTML = `<span><i style="background:${GROUP_COLOR.ai}"></i>${t('g_ai')}</span><span><i style="background:${GROUP_COLOR.data}"></i>${t('g_data')}</span><span><i style="background:${GROUP_COLOR.auto}"></i>${t('g_auto')}</span><span><i class="hub"></i>${t('g_hub')}</span>`;
+    $('#graphLegend').innerHTML = `<span><i style="background:${GROUP_COLOR.sec}"></i>${t('g_sec')}</span><span><i style="background:${GROUP_COLOR.ai}"></i>${t('g_ai')}</span><span><i style="background:${GROUP_COLOR.data}"></i>${t('g_data')}</span><span><i style="background:${GROUP_COLOR.auto}"></i>${t('g_auto')}</span><span><i class="hub"></i>${t('g_hub')}</span>`;
     info(); if (W) draw();
   }
   let resizeT = 0;

@@ -4,19 +4,19 @@
 export const I18N = {
   es: {
     nav_profile: 'Sobre mí', nav_projects: 'Proyectos', nav_exp: 'Experiencia', nav_stack: 'Stack', nav_contact: 'Contacto', menu: 'menú',
-    hero_label: 'applied ai engineer · santa cruz de la sierra, bo',
-    hero_role: 'Applied AI Engineer: conecto modelos de IA con <em>decisiones de negocio</em>.',
+    hero_label: 'ai + cybersecurity · santa cruz de la sierra, bo',
+    hero_role: 'IA aplicada a la ciberseguridad: construyo sistemas que <em>detectan, clasifican y responden</em> a incidentes, con un humano siempre en control.',
     hero_langs: 'idiomas de trabajo · <b>español · inglés · alemán</b>',
-    hero_tag: 'Sistemas que se ejecutan solos.',
-    hero_sub: 'IA aplicada, datos y automatización de punta a punta: desde el CSV sucio hasta el dashboard que el directorio sí lee.',
+    hero_tag: 'IA que defiende, personas que deciden.',
+    hero_sub: 'Triaje de incidentes para CSIRT, respuesta a ransomware y detección de datos sensibles, con modelos que corren en local y se miden antes de confiar en ellos.',
     cta_projects: 'Ver proyectos',
     profile_title: 'Sobre mí',
-    profile_text: 'Traduzco problemas de negocio en sistemas que funcionan. Levanto requerimientos con los equipos, limpio y modelo los datos, entreno o integro el modelo adecuado y entrego dashboards que usan tanto <em>operaciones</em> como <em>directorio</em>. Experiencia en IA aplicada, BI y automatización en equipos remotos e internacionales.',
+    profile_text: 'Construyo IA para equipos de seguridad: triaje de incidentes para un CSIRT, detección de datos sensibles en texto y defensas contra la manipulación de modelos (prompt injection). Vengo de la IA aplicada, los datos y la automatización, con experiencia en fraude e investigaciones y en un organismo internacional, y formé mi base en seguridad con el curso de CSIRT de FIRST, Cisco Networking Academy y ethical hacking. Diseño cada sistema para que corra en local, mida su precisión con datos que no vio y deje la decisión final al <em>analista</em>.',
     orgs_label: 'Organizaciones',
     impact_title: 'Impacto medible.',
     impact_note: 'Cifras de proyectos reales. Las marcadas como objetivo son metas de diseño del sistema, no resultados ya medidos.',
     projects_title: 'Proyectos.',
-    projects_note: 'Ocho sistemas, de lakehouses y copilotos con IA en Databricks a automatización con LLMs. Abre cada uno para ver el problema, la solución y los resultados.',
+    projects_note: 'Diez sistemas. Primero, ciberseguridad con IA: triaje de incidentes, respuesta a ransomware y detección de datos sensibles. Después, IA aplicada y datos. Abre cada uno para ver el problema, la solución y los resultados.',
     sim_live_text: 'Pruébalo: elige una política de reposición y mira cómo cambian los quiebres por talla.', sim_live_sample: 'talla M · quiebre 13% → 3% · venta perdida −57%', sim_live_cta: 'Abrir simulador →', sim_float: '▶ simulador interactivo · clic para probar',
     sim_title: 'Simulador de reposición', sim_note: 'El mismo año, con exactamente la misma demanda, repetido con tres políticas. Datos reales del backtest del proyecto (KPIs: promedio de 3 semillas; gráfico: semilla 42).',
     sim_pol: { even_split: 'Reparto parejo (hoy)', size_curve: 'Curva de tallas', size_aware: 'Curva + demanda sin censura' },
@@ -31,7 +31,7 @@ export const I18N = {
     stack_title: 'Stack y formación.',
     stack_note: 'Cada tecnología conectada con los proyectos y trabajos donde la usé. Pasa el mouse o toca un nodo; los proyectos se abren con un clic.',
     full_list: 'Ver lista completa de habilidades',
-    g_ai: 'IA y ML', g_data: 'Datos y BI', g_auto: 'Automatización y procesos', g_hub: 'Proyecto / trabajo',
+    g_sec: 'Ciberseguridad', g_ai: 'IA y ML', g_data: 'Datos y BI', g_auto: 'Automatización y procesos', g_hub: 'Proyecto / trabajo',
     g_hint: 'Selecciona un nodo para ver sus conexiones.', g_techs: 'tecnologías', g_hubs: 'proyectos y trabajos', g_links: 'conexiones',
     g_used: n => `Usada en ${n} ${n === 1 ? 'lugar' : 'lugares'}`, g_uses: n => `${n} tecnologías`, g_case: 'Proyecto', g_exp: 'Experiencia',
     g_open_case: 'Ver caso →', g_open_exp: 'Ver experiencia →',
@@ -41,28 +41,28 @@ export const I18N = {
     risk: 'Nivel de riesgo', risk_levels: ['Bajo', 'Medio', 'Alto', 'Crítico'],
     cat_cred: 'Credencial', cat_card: 'Tarjeta', cat_ci: 'Documento (CI)', cat_email: 'Email', cat_phone: 'Teléfono',
     demo_sample: 'Hola equipo, les paso los datos del cliente para el alta:\nNombre: Juan Pérez — CI 4839201 SC\nCorreo: juan.perez@ejemplo.com · Cel: +591 71234567\nTarjeta de pago: 4111 1111 1111 1111 (vence 08/28)\nOtra tarjeta a revisar: 4111 1111 1111 1112\nAcceso al sistema: usuario jperez / password: Verano#2026\nAPI del ERP: api_key=sk_test_51HxQ2eZvKYlo2C0FAKEKEY9zX',
-    contact_title: '¿Tienes un proceso que debería correr solo?',
+    contact_title: '¿Construimos IA que refuerce tu respuesta a incidentes?',
     copy: 'copiar', copied: 'copiado ✓', copy_fail: 'selecciona y copia',
     footer_made: 'un solo archivo · html · tailwind · javascript',
     case_back: '← Proyectos', case_problem: 'Problema', case_solution: 'Solución', case_results: 'Métricas y resultado', case_stack: 'Stack y enlaces',
     case_private: 'Código privado del cliente', case_repo: 'Ver repositorio en GitHub', case_prev: '← Anterior', case_next: 'Siguiente →',
-    media_pending: '▶ video próximamente', note_fictitious: 'Grabación del sistema real con datos ficticios.', note_mockup: 'Mockup basado en la presentación del proyecto.', note_outputs: 'Resultados reales de la ejecución en Databricks · cliente simulado y datos sintéticos.', note_app: 'La Databricks App del proyecto con los resultados reales de la ejecución · cliente simulado y datos sintéticos.', target: 'objetivo', see_case: 'Ver caso →', role: 'Rol',
+    media_pending: '▶ video próximamente', note_fictitious: 'Grabación del sistema real con datos ficticios.', note_mockup: 'Mockup basado en la presentación del proyecto.', note_outputs: 'Resultados reales de la ejecución en Databricks · cliente simulado y datos sintéticos.', note_app: 'La Databricks App del proyecto con los resultados reales de la ejecución · cliente simulado y datos sintéticos.', note_csirt: 'Interfaz real del proyecto con reportes de incidentes ficticios.', note_kit: 'Resumen de una página del kit · país, organizaciones y hechos ficticios.', target: 'objetivo', see_case: 'Ver caso →', role: 'Rol',
   },
   en: {
     nav_profile: 'About', nav_projects: 'Projects', nav_exp: 'Experience', nav_stack: 'Stack', nav_contact: 'Contact', menu: 'menu',
-    hero_label: 'applied ai engineer · santa cruz de la sierra, bo',
-    hero_role: 'Applied AI Engineer: I connect AI models to <em>business decisions</em>.',
+    hero_label: 'ai + cybersecurity · santa cruz de la sierra, bo',
+    hero_role: 'AI applied to cybersecurity: I build systems that <em>detect, triage and respond</em> to incidents, with a human always in control.',
     hero_langs: 'working languages · <b>spanish · english · german</b>',
-    hero_tag: 'Systems that run themselves.',
-    hero_sub: 'Applied AI, data and automation end to end: from the dirty CSV to the dashboard the board actually reads.',
+    hero_tag: 'AI that defends, people who decide.',
+    hero_sub: 'Incident triage for CSIRTs, ransomware response and sensitive-data detection, with models that run locally and are measured before they are trusted.',
     cta_projects: 'View projects',
     profile_title: 'About',
-    profile_text: 'I translate business problems into systems that work. I gather requirements with the teams, clean and model the data, train or integrate the right model, and ship dashboards used by both <em>operations</em> and the <em>board</em>. Experience in applied AI, BI and automation across remote, international teams.',
+    profile_text: 'I build AI for security teams: incident triage for a CSIRT, sensitive-data detection in text and defences against model manipulation (prompt injection). I come from applied AI, data and automation, with experience in fraud and investigations and at an international organization, and I built my security foundation with FIRST’s CSIRT course, Cisco Networking Academy and ethical hacking. I design every system to run locally, measure its accuracy on data it has not seen and leave the final call to the <em>analyst</em>.',
     orgs_label: 'Organizations',
     impact_title: 'Measured impact.',
     impact_note: 'Figures from real projects. Those marked as target are system design goals, not results already measured.',
     projects_title: 'Projects.',
-    projects_note: 'Eight systems, from Databricks lakehouses and AI copilots to LLM automation. Open each one to see the problem, the solution and the results.',
+    projects_note: 'Ten systems. First, AI for cybersecurity: incident triage, ransomware response and sensitive-data detection. Then, applied AI and data. Open each one to see the problem, the solution and the results.',
     sim_live_text: 'Try it: pick a replenishment policy and watch stockouts change by size.', sim_live_sample: 'size M · stockout 13% → 3% · lost sales −57%', sim_live_cta: 'Open simulator →', sim_float: '▶ interactive simulator · click to try',
     sim_title: 'Replenishment simulator', sim_note: 'The same year, with exactly the same demand, replayed under three policies. Real data from the project backtest (KPIs: average of 3 seeds; chart: seed 42).',
     sim_pol: { even_split: 'Even split (today)', size_curve: 'Size curve', size_aware: 'Size curve + uncensored demand' },
@@ -77,7 +77,7 @@ export const I18N = {
     stack_title: 'Stack & education.',
     stack_note: 'Every technology connected to the projects and jobs where I used it. Hover or tap a node; projects open on click.',
     full_list: 'See the full skills list',
-    g_ai: 'AI & ML', g_data: 'Data & BI', g_auto: 'Automation & process', g_hub: 'Project / job',
+    g_sec: 'Cybersecurity', g_ai: 'AI & ML', g_data: 'Data & BI', g_auto: 'Automation & process', g_hub: 'Project / job',
     g_hint: 'Select a node to see its connections.', g_techs: 'technologies', g_hubs: 'projects & jobs', g_links: 'connections',
     g_used: n => `Used in ${n} ${n === 1 ? 'place' : 'places'}`, g_uses: n => `${n} technologies`, g_case: 'Project', g_exp: 'Experience',
     g_open_case: 'View case →', g_open_exp: 'View experience →',
@@ -87,12 +87,12 @@ export const I18N = {
     risk: 'Risk level', risk_levels: ['Low', 'Medium', 'High', 'Critical'],
     cat_cred: 'Credential', cat_card: 'Card', cat_ci: 'ID document (CI)', cat_email: 'Email', cat_phone: 'Phone',
     demo_sample: 'Hi team, here are the client details for onboarding:\nName: John Smith — CI 4839201 SC\nEmail: john.smith@example.com · Mobile: +591 71234567\nPayment card: 4111 1111 1111 1111 (exp 08/28)\nAnother card to check: 4111 1111 1111 1112\nSystem access: user jsmith / password: Summer#2026\nERP API: api_key=sk_test_51HxQ2eZvKYlo2C0FAKEKEY9zX',
-    contact_title: 'Got a process that should run itself?',
+    contact_title: 'Shall we build AI that strengthens your incident response?',
     copy: 'copy', copied: 'copied ✓', copy_fail: 'select & copy',
     footer_made: 'one file · html · tailwind · javascript',
     case_back: '← Projects', case_problem: 'Problem', case_solution: 'Solution', case_results: 'Metrics & results', case_stack: 'Stack & links',
     case_private: 'Private client code', case_repo: 'View repository on GitHub', case_prev: '← Previous', case_next: 'Next →',
-    media_pending: '▶ video coming soon', note_fictitious: 'Recording of the real system using fictitious data.', note_mockup: 'Mockup based on the project presentation.', note_outputs: 'Real outputs from the Databricks run · simulated client and synthetic data.', note_app: 'The project’s Databricks App with real outputs from the run · simulated client and synthetic data.', target: 'target', see_case: 'View case →', role: 'Role',
+    media_pending: '▶ video coming soon', note_fictitious: 'Recording of the real system using fictitious data.', note_mockup: 'Mockup based on the project presentation.', note_outputs: 'Real outputs from the Databricks run · simulated client and synthetic data.', note_app: 'The project’s Databricks App with real outputs from the run · simulated client and synthetic data.', note_csirt: 'The project’s real interface with fictitious incident reports.', note_kit: 'One-page summary of the kit · fictitious country, organizations and events.', target: 'target', see_case: 'View case →', role: 'Role',
   }
 };
 /* ================= data (fuente: CV) ================= */
@@ -103,19 +103,63 @@ export const FACTS = [
 ];
 
 export const IMPACT = [
+  { n: '75%', l: { es: 'Acierto en la clase del incidente con IA local sobre 20 reportes nuevos, frente a 15% de una línea base por reglas.', en: 'Incident-class accuracy with local AI on 20 held-out reports, versus 15% for a rule-based baseline.' }, org: { es: 'Proyecto propio · Ciberseguridad', en: 'Personal project · Cybersecurity' }, slug: 'csirt-triage-assistant' },
   { n: '−57%', l: { es: 'Venta perdida con el mismo inventario, en un backtest contrafactual de la política de reposición en Databricks.', en: 'Lost sales at the same inventory, in a counterfactual backtest of a replenishment policy on Databricks.' }, org: { es: 'Proyecto propio · Databricks', en: 'Personal project · Databricks' }, slug: 'retail-lakehouse-databricks' },
   { n: '−75%', l: { es: 'Tiempo de procesamiento de facturas: de 8 h a 2 h por cliente a la semana.', en: 'Invoice processing time: from 8 h to 2 h per client per week.' }, org: 'Moreno Baldivieso', target: true, slug: 'invoice-automation-ai' },
   { n: '21K+', l: { es: 'Filas de datos oficiales del INE analizadas en 5 datasets.', en: 'Rows of official INE data analyzed across 5 datasets.' }, org: { es: 'Proyecto propio', en: 'Personal project' }, slug: 'bolivia-education-analysis' },
-  { n: { es: '3 días', en: '3 days' }, l: { es: 'De un CSV crudo a una plataforma de HR analytics con dashboards para dos audiencias.', en: 'From a raw CSV to an HR analytics platform with dashboards for two audiences.' }, org: 'Moreno Baldivieso', slug: 'hr-analytics-platform' },
 ];
 
 export const TAGS = [
-  ['all', null], ['ai', { es: 'ia', en: 'ai' }], ['nlp', 'nlp'], ['ml', 'ml'], ['data', { es: 'datos', en: 'data' }], ['automation', { es: 'automatización', en: 'automation' }], ['security', { es: 'seguridad', en: 'security' }],
+  ['all', null], ['security', { es: 'ciberseguridad', en: 'cybersecurity' }], ['ai', { es: 'ia', en: 'ai' }], ['nlp', 'nlp'], ['ml', 'ml'], ['data', { es: 'datos', en: 'data' }], ['automation', { es: 'automatización', en: 'automation' }],
 ];
 export const TAG_LABEL = Object.fromEntries(TAGS.filter(x => x[1]).map(([k, v]) => [k, v]));
 
 /* media: para agregar un video luego → media: { type: 'video', src: 'media/invoice.mp4' } */
 export const PROJECTS = [
+  { slug: 'csirt-triage-assistant', title: 'CSIRT Triage Assistant', org: { es: 'Proyecto propio', en: 'Personal project' }, hue: 220, tags: ['security', 'ai', 'automation'],
+    media: { type: 'image', src: 'media/csirt-triage-assistant.jpg', note: 'csirt' },
+    gallery: [
+      { src: 'media/csirt-triage-assistant-eval.jpg', cap: { es: 'Evaluación con 20 reportes nuevos: IA local frente a una línea base por reglas.', en: 'Evaluation on 20 held-out reports: local AI versus a rule-based baseline.' } },
+      { src: 'media/csirt-triage-assistant-iocs-cvss.jpg', cap: { es: 'Indicadores extraídos con reglas y mostrados sin enlaces activos; CVSS v4.0 calculado con la fórmula de FIRST.', en: 'Indicators extracted with rules and shown defanged; CVSS v4.0 computed with FIRST’s formula.' } },
+      { src: 'media/csirt-triage-assistant-advisory.jpg', cap: { es: 'Borrador de alerta en español con etiqueta TLP, pendiente de aprobación del analista.', en: 'Spanish advisory draft with a TLP label, pending analyst approval.' } },
+    ],
+    link: 'https://github.com/narichunarze/csirt-triage-assistant',
+    role: { es: 'IA aplicada a la ciberseguridad · dic 2026', en: 'AI for cybersecurity · Dec 2026' },
+    problem: { es: 'Un CSIRT nacional recibe reportes de incidentes por correo, en español e inglés y sin formato. Clasificarlos, extraer los indicadores, calcular la severidad y redactar la alerta para la víctima se hace a mano, y los datos de un incidente no pueden enviarse a servicios en la nube.', en: 'A national CSIRT receives incident reports by email, in Spanish and English and with no fixed format. Classifying them, extracting indicators, scoring severity and drafting the victim advisory is done by hand, and incident data cannot be sent to cloud services.' },
+    solution: { es: 'Un asistente de triaje que corre en local con Ollama. Un LLM clasifica cada reporte con la taxonomía RSIT de ENISA y propone la prioridad; reglas deterministas extraen los indicadores de compromiso; la fórmula oficial de FIRST calcula el CVSS v4.0; y las alertas en español e inglés se arman con plantillas y etiqueta TLP 2.0, sin texto inventado por el modelo. El analista aprueba o corrige cada caso y un registro de auditoría guarda sus decisiones sin almacenar el reporte. Lo evalué con 20 reportes nuevos: la primera corrida reveló que un reporte manipulado lograba bajar su propia prioridad, y lo corregí.', en: 'A triage assistant that runs locally with Ollama. An LLM classifies each report with the ENISA RSIT taxonomy and proposes a priority; deterministic rules extract indicators of compromise; FIRST’s official formula computes CVSS v4.0; and Spanish and English advisories are built from templates with a TLP 2.0 label, with no text invented by the model. The analyst approves or corrects every case, and an audit log keeps their decisions without storing the report. I evaluated it on 20 held-out reports: the first run showed that a manipulated report could lower its own priority, and I fixed it.' },
+    metrics: [
+      { v: '75%', l: { es: 'clase del incidente correcta en 20 reportes nuevos (línea base por reglas: 15%)', en: 'correct incident class on 20 held-out reports (rule-based baseline: 15%)' } },
+      { v: '100%', l: { es: 'de las prioridades a no más de un nivel de la correcta', en: 'of priorities within one level of the correct one' } },
+      { v: '2/2', l: { es: 'intentos de prompt injection detectados y sin poder bajar la prioridad, tras la corrección', en: 'prompt-injection attempts flagged and unable to lower priority, after the fix' } },
+      { v: '0', l: { es: 'datos enviados a la nube: el modelo corre en la máquina del analista', en: 'data sent to the cloud: the model runs on the analyst’s machine' } },
+    ],
+    stack: ['Python', 'LLMs', 'Ollama', 'Prompt-injection defense', 'ENISA RSIT', 'CVSS v4.0', 'TLP 2.0', 'IOC extraction', 'Regex', 'Streamlit', 'pydantic', 'pytest', 'Human-in-the-loop'] },
+  { slug: 'ih-csirt-incident-response-kit', title: 'IH-CSIRT Ransomware Response Kit', org: { es: 'Proyecto propio', en: 'Personal project' }, hue: 250, tags: ['security'],
+    media: { type: 'image', src: 'media/ih-csirt-kit.jpg', note: 'kit' },
+    gallery: [
+      { src: 'media/ih-csirt-kit-figure.jpg', cap: { es: 'El CSIRT ficticio de un vistazo: equipo 24x7, tiempos de respuesta y las funciones de NIST CSF 2.0.', en: 'The fictitious CSIRT at a glance: a 24x7 team, response targets and the NIST CSF 2.0 Functions.' } },
+      { src: 'media/ih-csirt-kit-summary.jpg', cap: { es: 'Resumen de una página: reglas del playbook, severidades, ejercicio y contenido del repositorio.', en: 'One-page summary: playbook rules, severity levels, the exercise and repository contents.' } },
+    ],
+    link: 'https://github.com/narichunarze/ih-csirt-incident-response-kit',
+    role: { es: 'Proyecto de formación · curso de CSIRT de FIRST · dic 2026', en: 'Training project · FIRST CSIRT course · Dec 2026' },
+    problem: { es: 'En Nochebuena, un grupo de ransomware cifra a un proveedor de hosting que aloja servicios de cinco ministerios. El CSIRT nacional tiene que coordinar a muchas partes, preservar la evidencia bajo presión para restaurar, notificar a tiempo y comunicar solo hechos verificados.', en: 'On Christmas Eve, a ransomware group encrypts a hosting provider that serves five ministries. The national CSIRT has to coordinate many parties, preserve evidence under pressure to restore, notify on time and communicate only verified facts.' },
+    solution: { es: 'Un kit de respuesta para IH-CSIRT, el CSIRT nacional de un país ficticio: un playbook de ransomware basado en NIST SP 800-61 Rev. 3 y CSF 2.0, con niveles de severidad y tiempos de respuesta; un ejercicio de mesa diseñado con HSEEP; un informe posterior ilustrativo con plan de mejora; y el catálogo de servicios mapeado al FIRST CSIRT Services Framework v2.1. Todo en español e inglés.', en: 'A response kit for IH-CSIRT, the national CSIRT of a fictitious country: a ransomware playbook based on NIST SP 800-61 Rev. 3 and CSF 2.0, with severity levels and response targets; a tabletop exercise designed with HSEEP; an illustrative after-action report with an improvement plan; and the service catalogue mapped to the FIRST CSIRT Services Framework v2.1. All in Spanish and English.' },
+    metrics: [
+      { v: '9', l: { es: 'inyecciones en el ejercicio de mesa “Noche de Paz”', en: 'injects in the “Noche de Paz” tabletop exercise' } },
+      { v: 'S1–S4', l: { es: 'niveles de severidad, con primera respuesta de 1 h a 24 h', en: 'severity levels, with first response from 1 h to 24 h' } },
+      { v: '24/72 h', l: { es: 'plazos de notificación, basados en NIS2', en: 'notification deadlines, modelled on NIS2' } },
+      { v: '5', l: { es: 'áreas de servicio del FIRST CSIRT Services Framework', en: 'service areas of the FIRST CSIRT Services Framework' } },
+    ],
+    stack: ['Incident response', 'NIST SP 800-61 Rev. 3', 'NIST CSF 2.0', 'TLP 2.0', 'HSEEP', 'NIST SP 800-84', 'FIRST CSIRT Framework', 'Tabletop exercises'] },
+  { slug: 'ai-data-risk-scanner', title: 'AI Data Risk Scanner', org: { es: 'Proyecto propio', en: 'Personal project' }, hue: -20, tags: ['security', 'ai', 'nlp'], media: null, demo: true, link: 'https://github.com/narichunarze/AI-Data-Risk-Scanner',
+    role: { es: 'Proyecto propio', en: 'Personal project' },
+    problem: { es: 'Datos personales, información financiera y credenciales terminan escondidos en texto no estructurado, donde nadie los busca hasta que se filtran.', en: 'Personal data, financial information and credentials end up hidden in unstructured text, where nobody looks until they leak.' },
+    solution: { es: 'Sistema NLP que combina reglas (Regex) y machine learning (spaCy NER) para detectar PII, datos financieros y credenciales.', en: 'NLP system combining rules (Regex) and machine learning (spaCy NER) to detect PII, financial data and credentials.' },
+    metrics: [
+      { v: '3', l: { es: 'tipos de riesgo: PII, financieros y credenciales', en: 'risk types: PII, financial data and credentials' } },
+      { v: { es: 'Híbrido', en: 'Hybrid' }, l: { es: 'reglas (Regex) + ML (spaCy NER)', en: 'rules (Regex) + ML (spaCy NER)' } },
+    ],
+    stack: ['Python', 'spaCy', 'NER', 'Regex', 'NLP'] },
   { slug: 'retail-lakehouse-databricks', title: 'Retail Lakehouse on Databricks', org: { es: 'Proyecto propio', en: 'Personal project' }, hue: 200, tags: ['data', 'ml', 'ai'], sim: true,
     media: { type: 'video', src: 'media/retail-lakehouse-databricks.mp4', poster: 'media/retail-lakehouse-databricks.jpg', note: 'synthetic' },
     gallery: [
@@ -155,15 +199,6 @@ export const PROJECTS = [
       { v: { es: 'Días → min', en: 'Days → min' }, l: { es: 'de revisión manual a un primer filtro automático', en: 'from manual review to an automated first screen' } },
     ],
     stack: ['Databricks', 'AI Functions', 'ai_query', 'ai_parse_document', 'Unity Catalog', 'Delta Lake', 'Lakeflow Jobs', 'MLflow', 'Databricks Apps', 'PySpark', 'SQL', 'Streamlit', 'Asset Bundles', 'GitHub Actions', 'pytest', 'Claude Code'] },
-  { slug: 'ai-data-risk-scanner', title: 'AI Data Risk Scanner', org: { es: 'Proyecto propio', en: 'Personal project' }, hue: -20, tags: ['ai', 'nlp', 'security'], media: null, demo: true, link: 'https://github.com/narichunarze/AI-Data-Risk-Scanner',
-    role: { es: 'Proyecto propio', en: 'Personal project' },
-    problem: { es: 'Datos personales, información financiera y credenciales terminan escondidos en texto no estructurado, donde nadie los busca hasta que se filtran.', en: 'Personal data, financial information and credentials end up hidden in unstructured text, where nobody looks until they leak.' },
-    solution: { es: 'Sistema NLP que combina reglas (Regex) y machine learning (spaCy NER) para detectar PII, datos financieros y credenciales.', en: 'NLP system combining rules (Regex) and machine learning (spaCy NER) to detect PII, financial data and credentials.' },
-    metrics: [
-      { v: '3', l: { es: 'tipos de riesgo: PII, financieros y credenciales', en: 'risk types: PII, financial data and credentials' } },
-      { v: { es: 'Híbrido', en: 'Hybrid' }, l: { es: 'reglas (Regex) + ML (spaCy NER)', en: 'rules (Regex) + ML (spaCy NER)' } },
-    ],
-    stack: ['Python', 'spaCy', 'NER', 'Regex', 'NLP'] },
   { slug: 'invoice-automation-ai', title: 'Invoice Automation AI', org: 'Moreno Baldivieso', hue: 0, tags: ['ai', 'automation'], media: { type: 'video', src: 'media/invoice-automation-ai.mp4', poster: 'media/invoice-automation-ai.jpg', note: 'fictitious' },
     role: { es: 'AI Developer · jul – ago 2026', en: 'AI Developer · Jul – Aug 2026' },
     problem: { es: 'Procesar las facturas de 21 clientes tomaba unas 8 horas por cliente a la semana: descargar datos del SIAT, extraer información de PDF y CSV y preparar a mano las plantillas para Odoo.', en: 'Processing invoices for 21 clients took about 8 hours per client per week: pulling data from SIAT, extracting information from PDFs and CSVs, and preparing Odoo templates by hand.' },
@@ -243,7 +278,8 @@ export const EXPERIENCE = [
 ];
 
 export const STACK = [
-  { k: 'ai_ml', title: { es: 'IA y Machine Learning', en: 'AI & Machine Learning' }, items: ['Generative AI', 'Agentic AI', 'Genie (Databricks)', 'Databricks AI Functions (ai_query, ai_parse_document)', 'AI-assisted development (Claude Code)', 'LLMs', 'RAG', 'Prompt Engineering', 'NLP', 'BERT / mBERT', 'Sentiment Analysis', 'SVM', 'Logistic Regression', 'Naive Bayes', 'Neural Networks', 'Prophet', 'Predictive Analytics', 'Human-in-the-loop'] },
+  { k: 'security', title: { es: 'Ciberseguridad', en: 'Cybersecurity' }, items: ['Incident response (NIST SP 800-61 Rev. 3 · CSF 2.0)', 'CSIRT operations (FIRST CSIRT Services Framework)', 'ENISA incident taxonomy (RSIT)', 'CVSS v4.0', 'Indicators of compromise (IOCs)', 'TLP 2.0', 'Tabletop exercises (HSEEP)', 'Prompt-injection defense', 'Sensitive-data detection (PII)', 'Threat management', 'Ethical hacking (fundamentals)', 'Fraud & investigations'] },
+  { k: 'ai_ml', title: { es: 'IA y Machine Learning', en: 'AI & Machine Learning' }, items: ['Generative AI', 'Local LLMs (Ollama)', 'Agentic AI', 'Genie (Databricks)', 'Databricks AI Functions (ai_query, ai_parse_document)', 'AI-assisted development (Claude Code)', 'LLMs', 'RAG', 'Prompt Engineering', 'NLP', 'BERT / mBERT', 'Sentiment Analysis', 'SVM', 'Logistic Regression', 'Naive Bayes', 'Neural Networks', 'Prophet', 'Predictive Analytics', 'Human-in-the-loop'] },
   { k: 'data_bi', title: { es: 'Datos y BI', en: 'Data & BI' }, items: ['Databricks', 'PySpark', 'Lakeflow Pipelines', 'Delta Lake', 'Unity Catalog', 'MLflow', 'Databricks Apps', 'Python', 'pandas', 'SQL', 'Power BI', 'Statistical Analysis', 'Data Visualization', 'KPI Development', 'Data Cleaning & ETL', 'EDA'] },
   { k: 'automation', title: { es: 'Automatización e ingeniería', en: 'Automation & engineering' }, items: ['Power Automate', 'Web Scraping', 'Cron', 'Docker / Compose', 'REST APIs', 'React', 'Node.js', 'TypeScript', 'Odoo', 'Git / GitHub', 'GitHub Actions (CI/CD)', 'Asset Bundles', 'pytest', 'Linux'] },
   { k: 'product', title: { es: 'Producto y procesos', en: 'Product & process' }, items: ['Requirements Gathering', 'Stakeholder Reporting', 'ITIL', 'Process Optimization', 'Project Management', 'Cross-functional Collaboration'] },
@@ -258,6 +294,7 @@ export const LEADERSHIP = [
     desc: { es: 'Solución tecnológica a un problema del mundo real, desarrollada en el hackatón internacional de la NASA y reconocida con el segundo lugar en la sede Santa Cruz.', en: 'A technology solution to a real-world problem, built at NASA’s international hackathon and awarded second place in Santa Cruz.' } },
 ];
 export const EDU = [
+  { label: { es: 'Formación en ciberseguridad · 2026', en: 'Cybersecurity training · 2026' }, title: { es: 'Cursos y certificados', en: 'Courses & certificates' }, sub: { es: 'FIRST CSIRT Basic Course · Cisco: Cyber Threat Management e Introducción a la Ciberseguridad · Operación Ethical Hacker (Hacker Mentor) · Scrum Fundamentals Certified', en: 'FIRST CSIRT Basic Course · Cisco: Cyber Threat Management and Introduction to Cybersecurity · Operación Ethical Hacker (Hacker Mentor) · Scrum Fundamentals Certified' } },
   { label: { es: 'Título', en: 'Degree' }, title: { es: 'Ingeniería en Sistemas Computacionales', en: 'Computational Systems Engineering' }, sub: { es: 'Universidad Privada Boliviana (UPB) · 2022–2026 · Egresada en junio de 2026', en: 'Universidad Privada Boliviana (UPB) · 2022–2026 · Program completed June 2026' } },
 ];
 
